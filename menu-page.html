@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karen Baker - Menu</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="menu-page.css">
+    <link rel="stylesheet" href="order-panel.css">
+    <link rel="stylesheet" href="product-modal.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-placeholder"></div>
+            </div>
+            <h1 class="brand">Karen Baker</h1>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu-page.html">Menu</a></li>
+                    <li>
+                        <a href="#" id="cart-link" class="cart-link" aria-label="Open cart">
+                            <svg class="cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M3 3h2l.4 2M7 13h10l4-8H5.4" stroke="#1F2937" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="10" cy="20" r="1" fill="#1F2937" />
+                                <circle cx="18" cy="20" r="1" fill="#1F2937" />
+                            </svg>
+                            <span class="cart-text">Cart</span>
+                            <span id="cart-badge" class="cart-badge" aria-hidden="true">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="cta-button">Order via DM</button>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="menu-page-hero">
+        <div class="menu-hero-container">
+            <h1 class="menu-hero-heading">Karen Baker's Menu</h1>
+            <p class="menu-hero-description">Explore all our 50+ treats, from sourdoughs and brioche to juices, parfaits and immunity shots. Use the category tab to simplify your journey while picking a product just like our ordering, add to order, then send and we'll be there to pick up your delivery.</p>
+        </div>
+    </section>
+
+    <section class="category-tabs">
+        <div class="category-container">
+            <div class="category-buttons">
+                <button class="category-btn active" data-target="sourdough">Sourdough</button>
+                <button class="category-btn" data-target="loafbread">Loaf Bread</button>
+                <button class="category-btn" data-target="quickbreads">Quick Breads & Muffins</button>
+                <button class="category-btn" data-target="bagels">Bagels</button>
+                <button class="category-btn" data-target="baguette">Baguette</button>
+                <button class="category-btn" data-target="sandwichrolls">Sandwich Rolls</button>
+                <button class="category-btn" data-target="burgerbuns">Burger Buns</button>
+                <button class="category-btn" data-target="flatbreads">Flat Breads</button>
+                <button class="category-btn" data-target="juices">Juices</button>
+                <button class="category-btn" data-target="immunityshots">Immunity Shots</button>
+                <button class="category-btn" data-target="parfaits">Yoghurt & Parfaits</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section" id="sourdough">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Sourdough</h2>
+                <p class="category-count">6 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="loafbread">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Loaf Bread</h2>
+                <p class="category-count">5 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="quickbreads">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Quick Breads & Muffins</h2>
+                <p class="category-count">4 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="bagels">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Bagels</h2>
+                <p class="category-count">6 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="baguette">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Baguette</h2>
+                <p class="category-count">3 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="sandwichrolls">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Sandwich Rolls</h2>
+                <p class="category-count">2 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="burgerbuns">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Burger Buns</h2>
+                <p class="category-count">5 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="flatbreads">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Flat Breads</h2>
+                <p class="category-count">6 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="juices">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Juices</h2>
+                <p class="category-count">6 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="immunityshots">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Immunity Shots</h2>
+                <p class="category-count">2 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <section class="category-section" id="parfaits">
+        <div class="category-container-main">
+            <div class="category-top-bar">
+                <h2 class="category-heading">Yoghurt & Parfaits</h2>
+                <p class="category-count">5 items available</p>
+            </div>
+            <div class="products-grid"></div>
+        </div>
+    </section>
+
+    <div class="cart-overlay"></div>
+    
+    <div id="order-card">
+        <div class="order-header">
+            <h2 class="order-title">Your Order</h2>
+            <button class="close-btn" id="close-panel-btn">&times;</button>
+        </div>
+        <p class="order-subtext">Your Cart</p>
+        <div class="order-items"></div>
+        <div class="order-total">
+            <span class="total-label">Total</span>
+            <span class="total-amount">₦0</span>
+        </div>
+        <div class="order-buttons">
+            <button class="whatsapp-btn" id="whatsapp-btn">Order via WhatsApp</button>
+            <button class="clear-btn" id="clear-cart-btn">Clear Cart</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="header.js"></script>
+    <script src="menu-page.js"></script>
+    <script src="product-modal.js"></script>
+    <script src="order-panel.js"></script>
+</body>
+</html>

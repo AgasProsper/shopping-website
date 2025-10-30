@@ -1,0 +1,347 @@
+.story {
+    width: 100%;
+    max-width: 1440px;
+    height: 596px;
+    background: #FCFAF8;
+    padding: 64px 96px;
+    margin: 0 auto;
+}
+
+.story-container {
+    width: 100%;
+    max-width: 1248px;
+    height: auto;
+    min-height: 468px;
+    display: flex;
+    gap: 48px;
+    margin: 0 auto;
+}
+
+.story-content {
+    width: 600px;
+    max-width: 600px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.story-heading {
+    width: 100%;
+    height: auto;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 36px;
+    color: #000000;
+}
+
+.story-text {
+    width: 100%;
+    height: auto;
+    font-family: Inter, sans-serif;
+    font-size: 14.88px;
+    font-weight: 300;
+    line-height: 24px;
+    color: #374151;
+}
+
+.features-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feature-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.feature-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    padding: 3px;
+    background: #DCFCE7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.feature-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: #16A34A;
+    stroke-width: 2px;
+}
+
+.feature-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-title {
+    font-family: Inter, sans-serif;
+    font-size: 14.88px;
+    font-weight: 350;
+    line-height: 24px;
+    color: #000000;
+}
+
+.feature-subtitle {
+    font-family: Inter, sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 24px;
+    color: #4B5563;
+}
+
+.instagram-btn {
+    width: 283px;
+    height: 48px;
+    padding: 12px 24px;
+    background: #281D15;
+    border: none;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Inter, sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+    line-height: 24px;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease-out;
+}
+
+.instagram-btn:hover {
+    background: #3d2a1f;
+}
+
+.instagram-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: #FFFFFF;
+}
+
+.story-images {
+    width: 600px;
+    height: 468px;
+    position: relative;
+}
+
+.main-image {
+    width: 600px;
+    height: 256px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px -2px rgba(0,0,0,0.1), 0px 4px 6px -1px rgba(0,0,0,0.1);
+    object-fit: cover;
+    position: absolute;
+    top: 230px;
+}
+
+.overlay-card {
+    width: 288px;
+    height: 188px;
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0px 2px 4px -2px rgba(0,0,0,0.1), 0px 4px 6px -1px rgba(0,0,0,0.1);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.overlay-card:first-of-type {
+    top: 20px;
+    right: 0;
+}
+
+.overlay-card:last-of-type {
+    top: 20px;
+    left: 0;
+}
+
+.overlay-title {
+    font-family: Inter, sans-serif;
+    font-size: 18.75px;
+    font-weight: 300;
+    line-height: 28px;
+    color: #000000;
+}
+
+.overlay-text {
+    font-family: Inter, sans-serif;
+    font-size: 14.88px;
+    font-weight: 300;
+    line-height: 24px;
+    color: #374151;
+}
+
+@media (max-width: 1024px) {
+    .story {
+        padding: 40px 20px;
+        height: auto;
+    }
+    
+    .story-container {
+        width: 100%;
+        flex-direction: column;
+        height: auto;
+        gap: 40px;
+    }
+    
+    .story-content, .story-images {
+        width: 100%;
+    }
+    
+    .story-heading, .story-text, .features-container {
+        width: 100%;
+    }
+    
+    .story-images {
+        height: 400px;
+        order: 1;
+    }
+    
+    .story-content {
+        order: 0;
+    }
+    
+    .main-image {
+        position: relative;
+        top: 0;
+        height: 250px;
+        width: 100%;
+    }
+    
+    .overlay-card {
+        position: relative;
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        margin: 16px auto;
+    }
+    
+    .overlay-card:first-of-type,
+    .overlay-card:last-of-type {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .story {
+        padding: 32px 16px;
+    }
+    
+    .story-container {
+        gap: 32px;
+    }
+    
+    .story-heading {
+        font-size: 22px;
+        line-height: 28px;
+        height: auto;
+    }
+    
+    .story-text {
+        font-size: 14px;
+    }
+    
+    .story-images {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .main-image {
+        height: 200px;
+        margin-bottom: 20px;
+        order: 2;
+    }
+    
+    .overlay-card {
+        padding: 20px;
+        margin: 12px auto;
+        order: 1;
+    }
+    
+    .overlay-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .overlay-text {
+        font-size: 13px;
+        line-height: 20px;
+    }
+    
+    .feature-title {
+        font-size: 14px;
+    }
+    
+    .feature-subtitle {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .story {
+        padding: 24px 12px;
+    }
+    
+    .story-heading {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    
+    .story-text {
+        font-size: 13px;
+        line-height: 20px;
+    }
+    
+    .main-image {
+        height: 180px;
+        order: 2;
+    }
+    
+    .overlay-card {
+        padding: 16px;
+        margin: 10px auto;
+        order: 1;
+    }
+    
+    .overlay-title {
+        font-size: 15px;
+        line-height: 22px;
+    }
+    
+    .overlay-text {
+        font-size: 12px;
+        line-height: 18px;
+    }
+    
+    .instagram-btn {
+        width: 100%;
+        max-width: 280px;
+        font-size: 14px;
+    }
+    
+    .feature-title {
+        font-size: 13px;
+    }
+    
+    .feature-subtitle {
+        font-size: 12px;
+    }
+}
