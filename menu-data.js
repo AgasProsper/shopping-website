@@ -1,6 +1,6 @@
-const menuData = {
+ const menuData = {
   sourdough: [
-    { name: "Purple sweet potato sourdough", price: "₦12,000", description: "Naturally colored and rich in antioxidants with a mild, earthy flavor." },
+    { name: "Purple sweet potato sourdough", price: "₦12,000", description: "Naturally colored and rich in antioxidants with a mild, earthy flavor.",Image:"images/purple-sweetpotato-sourdough.jpg" },
     { name: "Plain sourdough", price: "₦7,000", description: "Classic crusty bread with a chewy texture and mildly tangy taste." },
     { name: "Cinnamon raisin sourdough", price: "₦10,000", description: "Sweet and spiced sourdough, packed with juicy raisins." },
     { name: "Multiseed sourdough", price: "₦10,600", description: "A hearty loaf loaded with nutritious seeds for extra crunch." },
@@ -8,7 +8,7 @@ const menuData = {
     { name: "Whole wheat sourdough", price: "₦10,000", description: "A healthier twist on classic sourdough with a nutty taste." }
   ],
   loafbread: [
-    { name: "Brioche loaf", price: "₦8,000", description: "Rich, buttery, and soft – perfect for French toast or sandwiches." },
+    { name: "Brioche loaf", price: "₦8,000", description: "Rich, buttery, and soft – perfect for French toast or sandwiches.",Image:"images/brioche-loaf.jpg" },
     { name: "Plain white loaf", price: "₦3,800", description: "Soft, fluffy, and ideal for everyday toast and sandwiches." },
     { name: "Lean loaf", price: "₦2,500", description: "Simple, clean loaf for healthy, light meals." },
     { name: "Whole wheat multiseed loaf", price: "₦5,000", description: "Nutritious and hearty with the goodness of whole grains and seeds." },
@@ -94,9 +94,7 @@ Object.keys(menuData).forEach(category => {
   
   grid.innerHTML = menuData[category].map(product => `
     <div class="product-card">
-      <div class="product-image">
-  <img src="${product.image || 'images/heroimage.png'}" alt="${product.name}" loading="lazy" class="product-image-img">
-      </div>
+      <div class="product-image"></div>
       <div class="product-content">
         <div class="product-title-row">
           <h3 class="product-title">${product.name}</h3>
@@ -105,7 +103,7 @@ Object.keys(menuData).forEach(category => {
         <p class="product-description">${product.description}</p>
         <div class="product-buttons">
           <button class="btn-add-cart" data-name="${product.name}" data-price="${product.price.replace(/[₦,]/g, '')}">Add to Cart</button>
-          <button class="btn-view-details" data-name="${product.name}" data-price="${product.price}" data-description="${product.description}" data-category="${categoryNames[category]}" data-image="${product.image || 'images/heroimage.png'}">View details</button>
+          <button class="btn-view-details" data-name="${product.name}" data-price="${product.price}" data-description="${product.description}" data-category="${categoryNames[category]}">View details</button>
         </div>
       </div>
     </div>
@@ -118,7 +116,7 @@ Object.keys(menuData).forEach(category => {
         btn.dataset.price,
         btn.dataset.description,
         btn.dataset.category,
-        btn.dataset.image || 'images/placeholder.jpg'
+        'images/sourdough.jpg'
       );
     });
   });
