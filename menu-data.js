@@ -1,7 +1,7 @@
  const menuData = {
   sourdough: [
     { name: "Purple sweet potato sourdough", price: "₦12,000", description: "Naturally colored and rich in antioxidants with a mild, earthy flavor.",Image:"images/purple-sweetpotato-sourdough.jpg" },
-    { name: "Plain sourdough", price: "₦7,000", description: "Classic crusty bread with a chewy texture and mildly tangy taste." },
+    { name: "Plain sourdough", price: "₦7,000", description: "Classic crusty bread with a chewy texture and mildly tangy taste.",Image:"images/multiseed-sourdough2.jpg" },
     { name: "Cinnamon raisin sourdough", price: "₦10,000", description: "Sweet and spiced sourdough, packed with juicy raisins." },
     { name: "Multiseed sourdough", price: "₦10,600", description: "A hearty loaf loaded with nutritious seeds for extra crunch." },
     { name: "Turmeric & black pepper sourdough", price: "₦10,000", description: "Golden-hued bread with a peppery kick and anti-inflammatory benefits." },

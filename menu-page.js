@@ -4,7 +4,7 @@ const menuData = {
     {title: "Plain sourdough", price: "₦7,000", description: "Classic crusty bread with a chewy texture and mildly tangy taste.",image:"images/plain-sourdough.jpg"},
     {title: "Cinnamon raisin sourdough", price: "₦10,000", description: "Sweet and spiced sourdough, packed with juicy raisins.",image:"images/cinnamon-raisen-sourdough.jpg"},
     {title: "Multiseed sourdough", price: "₦10,600", description: "A hearty loaf loaded with nutritious seeds for extra crunch.",image:"images/multiseed-sourdough.jpg"},
-    {title: "Turmeric & black pepper sourdough", price: "₦10,000", description: "Golden-hued bread with a peppery kick and anti-inflammatory benefits.",image:"images/turmeric-blackpepper-sourdough.jpg"},
+    {title: "Turmeric & black pepper sourdough", price: "₦10,000", description: "Golden-hued bread with a peppery kick and anti-inflammatory benefits.",image:"images/turmeric-blackpepper-sourdough1.jpg"},
     {title: "Whole wheat sourdough", price: "₦10,000", description: "A healthier twist on classic sourdough with a nutty taste.",image:"images/whole-wheat-sourdough.jpg"}
   ],
   loafbread: [
