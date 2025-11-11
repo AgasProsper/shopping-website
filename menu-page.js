@@ -22,9 +22,9 @@ const menuData = {
   ],
   bagels: [
     {title: "Plain bagel", price: "₦8,800", description: "Chewy, classic bagel perfect for any spread."},
-    {title: "Cinnamon raisin bagel", price: "₦12,000", description: "Warm cinnamon flavor and juicy raisins in every bite."},
-    {title: "Multiseed bagel", price: "₦10,000", description: "Crunchy, nutritious, and perfect for hearty fillings."},
-    {title: "Whole wheat bagel", price: "₦10,000", description: "A wholesome take on the classic bagel."},
+    {title: "Cinnamon raisin bagel", price: "₦12,000", description: "Warm cinnamon flavor and juicy raisins in every bite.", image:"images/cinnamon-raisin-bagel.jpg"},
+    {title: "Multiseed bagel", price: "₦10,000", description: "Crunchy, nutritious, and perfect for hearty fillings.", image:"images/multiseed-bagel.jpg"},
+    {title: "Whole wheat bagel", price: "₦10,000", description: "A wholesome take on the classic bagel.",image:"images/whole-wheat-bagel.jpg"},
     {title: "Sesame bagel", price: "₦9,000", description: "Topped with toasted sesame seeds for extra flavor.",image:"images/sesame-bagel.jpg"},
     {title: "Viennois", price: "₦8,500", description: "Soft and slightly sweet, a cross between a bun and a roll.",image:"images/viennois.jpg"}
   ],
