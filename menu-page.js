@@ -81,10 +81,10 @@ const categoryNames = {
   baguette: "Baguette",
   sandwichrolls: "Sandwich Rolls",
   burgerbuns: "Burger Buns",
-  flatbreads: "Flat Breads",
-  juices: "Juices",
-  immunityshots: "Immunity Shots",
-  parfaits: "Yogurt & Parfaits"
+  // flatbreads: "Flat Breads",
+  // juices: "Juices",
+  // immunityshots: "Immunity Shots",
+  // parfaits: "Yogurt & Parfaits"
 };
 
 Object.keys(menuData).forEach(category => {
