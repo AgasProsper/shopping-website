@@ -43,34 +43,34 @@
     { name: "Small burgers (Pack of 8)", price: "₦9,500", description: "Ideal for medium-sized burgers or sandwiches." },
     { name: "Regular burgers (Pack of 9)", price: "₦9,500", description: "Classic burger buns – soft, fluffy, and just right." },
     { name: "English muffin (Pack of 9)", price: "₦9,000", description: "Crusty outside, soft inside – great for breakfast sandwiches." }
-  ],
-  flatbreads: [
-    { name: "Turmeric & black pepper flatbread (Pack of 5)", price: "₦10,000", description: "Spiced, golden flatbread full of flavor and warmth." },
-    { name: "Purple sweet potato flatbread (Pack of 5)", price: "₦10,000", description: "Vibrantly colored and slightly sweet, soft flatbread." },
-    { name: "Orange sweet potato flatbread (Pack of 5)", price: "₦10,000", description: "Sweet and savory flatbread made with orange sweet potato." },
-    { name: "Kale flatbread (Pack of 5)", price: "₦10,000", description: "Packed with greens, this flatbread is soft and nutritious." },
-    { name: "Tortilla (Pack of 5)", price: "₦7,500", description: "Soft, flexible flatbread for wraps, tacos, and more." },
-    { name: "Naan bread (Pack of 5)", price: "₦7,500", description: "Soft and pillowy Indian-style bread, perfect with dips." }
-  ],
-  juices: [
-    { name: "Pineapple juice", price: "₦2,600", description: "Fresh and tangy juice packed with tropical goodness." },
-    { name: "Orange juice", price: "₦4,000", description: "Refreshing, vitamin-rich juice made from ripe oranges." },
-    { name: "Pineapple & ginger juice", price: "₦5,000", description: "Zesty blend of sweet pineapple and spicy ginger." },
-    { name: "Watermelon juice", price: "₦5,000", description: "Cool, hydrating juice with a natural sweetness." },
-    { name: "Watermelon & mint juice", price: "₦4,500", description: "A refreshing combo of juicy watermelon and cooling mint." },
-    { name: "Sugarcane & mint", price: "₦4,500", description: "Natural sweet juice with a minty twist." }
-  ],
-  immunityshots: [
-    { name: "Beetroot immunity shot", price: "₦7,500", description: "A vibrant health shot loaded with antioxidants." },
-    { name: "Celery, cucumber, pineapple, parsley detox", price: "₦7,500", description: "A cleansing green shot to refresh and detoxify." }
-  ],
-  parfaits: [
-    { name: "Banoffee pie parfait", price: "₦8,000", description: "Layers of banana, toffee, and creamy yogurt – indulgent and fun." },
-    { name: "Lemon blueberry swirl parfait", price: "₦8,000", description: "Tangy lemon and sweet berries swirled into creamy perfection." },
-    { name: "Pina colada parfait", price: "₦8,000", description: "Tropical layers of pineapple, coconut, and yogurt." },
-    { name: "Chocolate chip cookie parfait", price: "₦8,000", description: "Crumbly cookies meet creamy yogurt in every spoonful." },
-    { name: "Strawberry cheesecake parfait", price: "₦8,000", description: "Rich cheesecake flavors with strawberry sweetness." }
-  ]
+   ],
+  // flatbreads: [
+  //   { name: "Turmeric & black pepper flatbread (Pack of 5)", price: "₦10,000", description: "Spiced, golden flatbread full of flavor and warmth." },
+  //   { name: "Purple sweet potato flatbread (Pack of 5)", price: "₦10,000", description: "Vibrantly colored and slightly sweet, soft flatbread." },
+  //   { name: "Orange sweet potato flatbread (Pack of 5)", price: "₦10,000", description: "Sweet and savory flatbread made with orange sweet potato." },
+  //   { name: "Kale flatbread (Pack of 5)", price: "₦10,000", description: "Packed with greens, this flatbread is soft and nutritious." },
+  //   { name: "Tortilla (Pack of 5)", price: "₦7,500", description: "Soft, flexible flatbread for wraps, tacos, and more." },
+  //   { name: "Naan bread (Pack of 5)", price: "₦7,500", description: "Soft and pillowy Indian-style bread, perfect with dips." }
+  // ],
+  // juices: [
+  //   { name: "Pineapple juice", price: "₦2,600", description: "Fresh and tangy juice packed with tropical goodness." },
+  //   { name: "Orange juice", price: "₦4,000", description: "Refreshing, vitamin-rich juice made from ripe oranges." },
+  //   { name: "Pineapple & ginger juice", price: "₦5,000", description: "Zesty blend of sweet pineapple and spicy ginger." },
+  //   { name: "Watermelon juice", price: "₦5,000", description: "Cool, hydrating juice with a natural sweetness." },
+  //   { name: "Watermelon & mint juice", price: "₦4,500", description: "A refreshing combo of juicy watermelon and cooling mint." },
+  //   { name: "Sugarcane & mint", price: "₦4,500", description: "Natural sweet juice with a minty twist." }
+  // ],
+  // immunityshots: [
+  //   { name: "Beetroot immunity shot", price: "₦7,500", description: "A vibrant health shot loaded with antioxidants." },
+  //   { name: "Celery, cucumber, pineapple, parsley detox", price: "₦7,500", description: "A cleansing green shot to refresh and detoxify." }
+  // ],
+  // parfaits: [
+  //   { name: "Banoffee pie parfait", price: "₦8,000", description: "Layers of banana, toffee, and creamy yogurt – indulgent and fun." },
+  //   { name: "Lemon blueberry swirl parfait", price: "₦8,000", description: "Tangy lemon and sweet berries swirled into creamy perfection." },
+  //   { name: "Pina colada parfait", price: "₦8,000", description: "Tropical layers of pineapple, coconut, and yogurt." },
+  //   { name: "Chocolate chip cookie parfait", price: "₦8,000", description: "Crumbly cookies meet creamy yogurt in every spoonful." },
+  //   { name: "Strawberry cheesecake parfait", price: "₦8,000", description: "Rich cheesecake flavors with strawberry sweetness." }
+  // ]
 };
 
 const categoryNames = {
