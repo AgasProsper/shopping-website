@@ -42,7 +42,7 @@ const menuData = {
     {title: "Mini burger sliders (Pack of 9)", price: "₦9,000", description: "Mini buns for stylish and tasty mini burgers."},
     {title: "Small burgers (Pack of 8)", price: "₦9,500", description: "Ideal for medium-sized burgers or sandwiches."},
     {title: "Regular burgers (Pack of 9)", price: "₦9,500", description: "Classic burger buns – soft, fluffy, and just right."},
-    {title: "English muffin (Pack of 9)", price: "₦9,000", description: "Crusty outside, soft inside – great for breakfast sandwiches."}
+    {title: "English muffin (Pack of 9)", price: "₦9,500", description: "Crusty outside, soft inside – great for breakfast sandwiches."}
   ],
   // flatbreads: [
   //   {title: "Turmeric & black pepper flatbread (Pack of 5)", price: "₦10,000", description: "Spiced, golden flatbread full of flavor and warmth."},
