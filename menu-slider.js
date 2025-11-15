@@ -9,12 +9,12 @@ const allMenuProducts = {
     { name: "Brioche loaf", price: "₦8,000", description: "Rich, buttery, and soft – perfect for French toast or sandwiches.", image: "images/brioche-loaf.jpg", category: "Buns" },
     { name: "Plain bagel", price: "₦8,800", description: "Chewy, classic bagel perfect for any spread.", image: "images/plain-bagel.jpg", category: "Buns" },
     { name: "Whole wheat bagel", price: "₦10,000", description: "A wholesome take on the classic bagel.", image: "images/whole-wheat-bagel.jpg", category: "Buns" },
-    { name: "Plain baguette (Pack of 3)", price: "₦10,000", description: "Traditional French bread with a crisp crust and soft inside.", image: "images/sourdough.jpg", category: "Sourdough" }
+    { name: "Plain baguette (Pack of 3)", price: "₦10,000", description: "Traditional French bread with a crisp crust and soft inside.", image: "images/plain-baguette.jpg", category: "Sourdough" }
   ],
-  "Muffins": [
-    { name: "Blueberry muffin", price: "₦3,500", description: "Fluffy muffins packed with fresh blueberries.", image: "images/bannabread.png", category: "Muffins" },
-    { name: "Chocolate chip muffin", price: "₦3,500", description: "Rich chocolate chips in every bite.", image: "images/bannabread.png", category: "Muffins" }
-  ],
+  // "Muffins": [
+  //   { name: "Blueberry muffin", price: "₦3,500", description: "Fluffy muffins packed with fresh blueberries.", image: "images/bannabread.png", category: "Muffins" },
+  //   { name: "Chocolate chip muffin", price: "₦3,500", description: "Rich chocolate chips in every bite.", image: "images/bannabread.png", category: "Muffins" }
+  // ],
   "Quick Breads": [
     { name: "Classic banana bread", price: "₦25,000", description: "Moist, sweet bread made with ripe bananas and love.", image: "images/bannabread.png", category: "Quick Breads" },
     { name: "Banana blueberry bread", price: "₦28,000", description: "Banana bread with bursts of fresh blueberries.", image: "images/banana-blueberry-bread.jpg", category: "Quick Breads" },
@@ -22,7 +22,7 @@ const allMenuProducts = {
   ],
   "Buns": [
     { name: "Brioche loaf", price: "₦8,000", description: "Rich, buttery, and soft – perfect for French toast or sandwiches.", image: "images/brioche-loaf.jpg", category: "Buns" },
-    { name: "Plain bagel", price: "₦8,800", description: "Chewy, classic bagel perfect for any spread.", image: "images/sourdough.jpg", category: "Buns" },
+    { name: "Plain bagel", price: "₦8,800", description: "Chewy, classic bagel perfect for any spread.", image: "images/plain-bagel.jpg", category: "Buns" },
     { name: "Whole wheat bagel", price: "₦10,000", description: "A wholesome take on the classic bagel.", image: "images/whole-wheat-bagel.jpg", category: "Buns" }
   ],
   // "Parfait": [

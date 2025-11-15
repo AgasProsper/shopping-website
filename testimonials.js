@@ -10,9 +10,9 @@ const testimonials = [
     image: "images/testimonia.jpg"
   },
   {
-    name: "Tunde Williams",
+    name: "James Williams",
     quote: "I order every week for my office meetings. The brioche loaf is always a hit with my team!",
-    image: "images/testimonia.jpg"
+    image: "images/james.jpg"
   },
   {
     name: "Amara Nwosu",

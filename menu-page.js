@@ -30,20 +30,20 @@ const menuData = {
   ],
   baguette: [
     {title: "Plain baguette (Pack of 3)", price: "₦10,000", description: "Traditional French bread with a crisp crust and soft inside.",image:"images/plain-baguette.jpg"},
-    {title: "Whole wheat baguette", price: "₦10,000", description: "A rustic baguette made with wholesome whole wheat flour."},
-    {title: "Multiseed baguette", price: "₦12,000", description: "Crispy crust with a nutty, seeded flavor throughout."}
-  ],
-  sandwichrolls: [
-    {title: "Viennois sandwich roll (Pack of 4)", price: "₦8,000", description: "Soft and slightly sweet, perfect for burgers or sandwiches."},
-    {title: "Submarine roll", price: "₦8,500", description: "Long and sturdy roll for all your favorite sandwich fillings."}
-  ],
-  burgerbuns: [
-    {title: "Mini burgers (Pack of 12)", price: "₦14,000", description: "Bite-sized buns perfect for sliders and party snacks."},
-    {title: "Mini burger sliders (Pack of 9)", price: "₦9,000", description: "Mini buns for stylish and tasty mini burgers."},
-    {title: "Small burgers (Pack of 8)", price: "₦9,500", description: "Ideal for medium-sized burgers or sandwiches."},
-    {title: "Regular burgers (Pack of 9)", price: "₦9,500", description: "Classic burger buns – soft, fluffy, and just right."},
-    {title: "English muffin (Pack of 9)", price: "₦9,500", description: "Crusty outside, soft inside – great for breakfast sandwiches."}
-  ],
+    {title: "Whole wheat baguette", price: "₦10,000", description: "A rustic baguette made with wholesome whole wheat flour.",image:"images/whole-wheat-baguette.jpg"},
+    {title: "Multiseed baguette", price: "₦12,000", description: "Crispy crust with a nutty, seeded flavor throughout.",image:"images/multiseed-baguette.jpg"}
+   ],
+  // sandwichrolls: [
+  //   {title: "Viennois sandwich roll (Pack of 4)", price: "₦8,000", description: "Soft and slightly sweet, perfect for burgers or sandwiches."},
+  //   {title: "Submarine roll", price: "₦8,500", description: "Long and sturdy roll for all your favorite sandwich fillings."}
+  // ],
+  // burgerbuns: [
+  //   {title: "Mini burgers (Pack of 12)", price: "₦14,000", description: "Bite-sized buns perfect for sliders and party snacks."},
+  //   {title: "Mini burger sliders (Pack of 9)", price: "₦9,000", description: "Mini buns for stylish and tasty mini burgers."},
+  //   {title: "Small burgers (Pack of 8)", price: "₦9,500", description: "Ideal for medium-sized burgers or sandwiches."},
+  //   {title: "Regular burgers (Pack of 9)", price: "₦9,500", description: "Classic burger buns – soft, fluffy, and just right."},
+  //   {title: "English muffin (Pack of 9)", price: "₦9,500", description: "Crusty outside, soft inside – great for breakfast sandwiches."}
+  // ],
   // flatbreads: [
   //   {title: "Turmeric & black pepper flatbread (Pack of 5)", price: "₦10,000", description: "Spiced, golden flatbread full of flavor and warmth."},
   //   {title: "Purple sweet potato flatbread (Pack of 5)", price: "₦10,000", description: "Vibrantly colored and slightly sweet, soft flatbread."},
